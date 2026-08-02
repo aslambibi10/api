@@ -1,5 +1,8 @@
 import 'package:app_a/screens/first_screen.dart';
+import 'package:app_a/screens/list_product_screen.dart';
 import 'package:app_a/screens/multiple_post_screen.dart';
+import 'package:app_a/screens/search_screen.dart';
+import 'package:app_a/screens/single_product_screen.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -17,7 +20,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const MultiplePostScreen(),
+      home: const SearchScreen(),
     );
   }
 }

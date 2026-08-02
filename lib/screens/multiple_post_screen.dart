@@ -3,6 +3,15 @@ import 'package:app_a/model/postmodel.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_spinkit/flutter_spinkit.dart';
 import 'package:http/http.dart'as http;
+
+//***************************************
+// get request
+// post request
+//
+//
+//pub dev--> http, cashed_network_image
+
+
 class MultiplePostScreen extends StatefulWidget {
   const MultiplePostScreen({super.key});
 
